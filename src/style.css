@@ -1,0 +1,348 @@
+:root {
+    --header-bg: #ffffff;
+    --text-dark: #1a1a1a;
+    --text-muted: #636e72;
+    --btn-hover-bg: #f0f0f0;
+    --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.05);
+    --shadow-md: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.main-header {
+    width: 100%;
+    background: var(--header-bg);
+    border-bottom: 1px solid #e0e0e0;
+    padding: 1rem 0;
+}
+
+.header-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 2rem;
+}
+
+.logo {
+    font-size: 1.2rem;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+    color: var(--text-dark);
+}
+
+.nav-menu {
+    display: flex;
+    gap: 1rem;
+}
+
+
+.nav-btn {
+    background: transparent;
+    border: none;
+    padding: 0.6rem 1.2rem;
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: var(--text-muted);
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    cursor: pointer;
+    border-radius: 8px; 
+    transition: all 0.2s ease;
+}
+
+.nav-btn:hover {
+    background: var(--btn-hover-bg);
+    color: var(--text-dark);
+}
+
+.nav-btn.active {
+    background: var(--btn-hover-bg);
+    color: var(--text-dark);
+    box-shadow: var(--shadow-sm);
+}
+
+.contact-btn {
+    background: var(--text-dark);
+    color: #ffffff;
+    box-shadow: var(--shadow-md);
+}
+
+.contact-btn:hover {
+    background: #333333;
+    color: #ffffff;
+    transform: translateY(-1px);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+}
+:root {
+    --black: #0a0a0a;
+    --white: #ffffff;
+    --light-gray: #fcfcfc;
+    --border: 1px solid rgba(0,0,0,0.1);
+}
+
+/* Header - Modern & Minimal */
+.main-header {
+    background: var(--white);
+    border-bottom: var(--border);
+    padding: 1.5rem 0;
+}
+
+.logo {
+    font-family: 'serif'; 
+    font-size: 1.8rem;
+    font-weight: 900;
+    letter-spacing: -1px;
+}
+
+.carousel {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    height: 70vh; 
+    background-color: #000;
+    overflow: hidden;
+}
+
+.carousel-text-left {
+    flex: 1; /* Takes up 50% */
+    padding: 0 8%;
+    background-color: #000;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    z-index: 10;
+}
+
+.carousel-text-left h1 {
+    color: #fff;
+    font-size: 4.5rem;
+    font-weight: 900;
+    line-height: 1;
+    margin: 0;
+    text-transform: uppercase;
+}
+
+#carousel-img {
+    flex: 1; /* Takes up the other 50% */
+    height: 100%;
+    object-fit: cover;
+    filter: grayscale(100%);
+}
+
+/* Sentiment Section Fix */
+#sentiment-section-wrapper {
+    background-color: #fff;
+    padding: 80px 0;
+}
+
+.customer-sentiment {
+    display: flex;
+    align-items: center;
+    width: 80%;
+    margin: 0 auto 30px auto;
+    padding: 30px 0;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+.customer-sentiment img {
+    height: 40px;
+    margin-right: 40px;
+}
+
+.customer-sentiment q {
+    font-size: 1.4rem;
+    color: #333;
+}
+#contact-section {
+    background-color: #000;
+    color: #fff;
+    padding: 100px 0;
+    width: 100%;
+}
+
+.contact-wrap {
+    width: 80%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.contact-wrap h2 {
+    font-size: 3.5rem;
+    font-weight: 900;
+    margin-bottom: 60px;
+    letter-spacing: -2px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+    padding-bottom: 20px;
+}
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px;
+}
+
+.contact-grid div span {
+    display: block;
+    text-transform: uppercase;
+    font-size: 0.8rem;
+    letter-spacing: 2px;
+    color: #888;
+    margin-bottom: 10px;
+}
+
+.contact-grid div a, 
+.contact-grid div address {
+    font-size: 1.2rem;
+    color: #fff;
+    text-decoration: none;
+    font-style: normal;
+    transition: color 0.3s ease;
+}
+
+.contact-grid div a:hover {
+    color: #63d471; /* Subtle green accent, fitting your UI preferences */
+}
+
+/* Mobile Responsiveness */
+@media (max-width: 768px) {
+    .contact-grid {
+        grid-template-columns: 1fr;
+    }
+    .contact-wrap h2 {
+        font-size: 2.2rem;
+    }
+}
+/* Container for all services */
+.service-list {
+    background-color: #ffffff;
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+}
+
+/* Individual Service Row */
+.service {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 120px 10%; /* Plenty of whitespace for luxury feel */
+    gap: 100px;
+    border-bottom: 1px solid #eee;
+}
+
+/* The "Z-Pattern": Every even-numbered service flips its order */
+.service:nth-child(even) {
+    flex-direction: row-reverse;
+}
+
+/* Large, Grayscale Images */
+.service img {
+    flex: 1;
+    max-width: 50%;
+    height: 500px;
+    object-fit: cover;
+    filter: grayscale(100%);
+    transition: filter 0.6s ease, transform 0.6s ease;
+}
+
+.service:hover img {
+    filter: grayscale(0%);
+    transform: scale(1.02); /* Subtle grow effect */
+}
+
+/* Text Styling */
+.service div {
+    flex: 1;
+}
+
+.service h3 {
+    font-family: 'serif';
+    font-size: 3rem;
+    font-weight: 900;
+    margin-bottom: 25px;
+    text-transform: uppercase;
+    letter-spacing: -1px;
+}
+
+.service p {
+    font-size: 1.2rem;
+    line-height: 1.8;
+    color: #333;
+    white-space: pre-line; /* Respects the newlines we add in JS */
+}
+/* About Page Styles */
+.about-container {
+    display: flex;
+    min-height: 80vh;
+    background: #fff;
+}
+
+.about-text {
+    flex: 1;
+    padding: 100px 10%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.about-text h1 {
+    font-size: 4rem;
+    font-weight: 900;
+    margin-bottom: 30px;
+    text-transform: uppercase;
+}
+
+.about-text p {
+    font-size: 1.2rem;
+    line-height: 1.8;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+.about-image {
+    flex: 1;
+    background: #0a0a0a; /* Placeholder black box or background image */
+    background-size: cover;
+    background-position: center;
+    filter: grayscale(100%);
+}
+
+/* Contact Page Styles */
+.contact-page-layout {
+    padding: 120px 10%;
+    background: #fff;
+    min-height: 80vh;
+}
+
+.contact-header h1 {
+    font-size: 5rem;
+    font-weight: 950;
+    letter-spacing: -3px;
+    margin: 0;
+}
+
+.contact-details-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 60px;
+    margin-top: 100px;
+    border-top: 1px solid #000;
+    padding-top: 40px;
+}
+
+.detail-item span {
+    display: block;
+    text-transform: uppercase;
+    font-size: 0.8rem;
+    letter-spacing: 2px;
+    color: #888;
+    margin-bottom: 15px;
+}
+
+.detail-item a, .detail-item address {
+    font-size: 1.5rem;
+    color: #000;
+    text-decoration: none;
+    font-style: normal;
+    font-weight: 600;
+}
